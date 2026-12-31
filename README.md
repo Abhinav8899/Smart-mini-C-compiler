@@ -79,3 +79,9 @@ You can pipe a source file directly into the compiler:
 ```bash
 make test
 ```
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License, see [LICENSE](LICENSE).
