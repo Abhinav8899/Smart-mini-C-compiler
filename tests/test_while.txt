@@ -1,0 +1,23 @@
+// while with break and continue: sum odd numbers up to 7
+int n;
+int sum;
+n = 0;
+sum = 0;
+
+while (n < 10) {
+    n = n + 1;
+    if (n % 2 == 0) {
+        continue;
+    }
+    if (n > 7) {
+        break;
+    }
+    sum = sum + n;
+}
+
+print(sum);
+
+// Explicit cast
+float total;
+total = (float)sum;
+print(total);
