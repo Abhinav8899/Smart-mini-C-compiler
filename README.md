@@ -8,7 +8,7 @@
 ## 📌 Project Overview
 This project is a custom, production-grade compiler architecture built using **C, Flex (Lexical Analysis), and Bison (Syntax Analysis)**. It translates a high-level, C-like programming language into an optimized Intermediate Representation (IR) known as Three-Address Code (TAC).
 
-Moving beyond standard academic compilers, this project prioritizes **modern Developer Experience (DX)** and robust memory management, featuring a scoped symbol table, AI-assisted heuristic error correction, in-place constant folding, and precise source-pointer diagnostics.
+Moving beyond standard academic compilers, this project prioritizes **modern Developer Experience (DX)** and robust memory management, featuring a scoped symbol table, heuristic error correction, in-place constant folding, and precise source-pointer diagnostics.
 
 ---
 
