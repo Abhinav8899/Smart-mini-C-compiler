@@ -18,7 +18,7 @@ Moving beyond standard academic compilers, this project prioritizes **modern Dev
 * **Source Pointer Diagnostics:** Tracks line and column numbers to display precise error locations with caret (`^`) indicators directly under the faulty source code, mirroring tools like Clang and Rust.
 * **"Did you mean?" Heuristics:** Implements a Levenshtein Distance algorithm to detect typos in undeclared variables/arrays and actively suggests the closest matching identifier.
 * **Smart Semantic Warnings:** Provides helpful hints (e.g., "Implicit int -> float conversion. Consider using a cast") instead of crashing abruptly.
-* **CLI Inspection Tools:** Supports command-line flags (`--dump-ast`, `--dump-tac`) to use the compiler as a modular debugging tool.
+* **Inspection Output:** Prints the symbol table, AST, and TAC for each successfully compiled program.
 
 ### 2. Advanced Semantic Analysis
 * **Scoped Symbol Tables:** Utilizes a *Stack of Hash Tables* (`push_scope()` / `pop_scope()`) to perfectly handle block-local variables, function parameters, and variable shadowing without memory collisions.
@@ -73,3 +73,9 @@ make
 You can pipe a source file directly into the compiler:
 ```bash
 ./compiler < tests/test_full.txt
+```
+
+### Running the Tests
+```bash
+make test
+```
